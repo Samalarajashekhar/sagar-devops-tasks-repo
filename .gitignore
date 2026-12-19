@@ -1,0 +1,19 @@
+# Ignore log files
+*.log
+
+# Ignore text files
+*.txt
+
+# Ignore temporary files
+*.tmp
+
+# Ignore environment files
+.env
+
+# Ignore directories
+node_modules/
+logs/
+
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.backup
